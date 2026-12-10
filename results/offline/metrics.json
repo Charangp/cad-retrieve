@@ -1,0 +1,139 @@
+{
+  "backend": "offline",
+  "n_test_parts": 90,
+  "part_to_part": {
+    "D2 shape histogram (no learning)": {
+      "recall@1": 0.6888888888888889,
+      "precision@5": 0.56,
+      "mAP": 0.4942846799735884
+    },
+    "Rendered views, frozen image encoder": {
+      "recall@1": 0.7444444444444445,
+      "precision@5": 0.6311111111111111,
+      "mAP": 0.6379142222580734
+    },
+    "Geometry (trained PointNet)": {
+      "recall@1": 0.9888888888888889,
+      "precision@5": 0.9333333333333333,
+      "mAP": 0.9109623130326001
+    },
+    "Views (trained projection)": {
+      "recall@1": 0.9333333333333333,
+      "precision@5": 0.8133333333333334,
+      "mAP": 0.7881476649496092
+    },
+    "Geometry + views (fused)": {
+      "recall@1": 0.9777777777777777,
+      "precision@5": 0.9066666666666666,
+      "mAP": 0.8733415009908111
+    }
+  },
+  "invariance": {
+    "mirror": {
+      "D2 shape histogram (no learning)": {
+        "top1": 0.8555555555555555,
+        "median_rank": 1.0
+      },
+      "Rendered views, frozen image encoder": {
+        "top1": 0.8,
+        "median_rank": 1.0
+      },
+      "Geometry (trained PointNet)": {
+        "top1": 0.8444444444444444,
+        "median_rank": 1.0
+      },
+      "Geometry + views (fused)": {
+        "top1": 0.8444444444444444,
+        "median_rank": 1.0
+      }
+    },
+    "scale": {
+      "D2 shape histogram (no learning)": {
+        "top1": 0.34444444444444444,
+        "median_rank": 3.0
+      },
+      "Rendered views, frozen image encoder": {
+        "top1": 0.5111111111111111,
+        "median_rank": 1.0
+      },
+      "Geometry (trained PointNet)": {
+        "top1": 0.5888888888888889,
+        "median_rank": 1.0
+      },
+      "Geometry + views (fused)": {
+        "top1": 0.5777777777777777,
+        "median_rank": 1.0
+      }
+    }
+  },
+  "text_to_part": {
+    "precision@5": 0.4666666666666667,
+    "mAP": 0.5212643602092044,
+    "per_query": {
+      "flat_plate": [
+        "slotted_block",
+        "slotted_block",
+        "slotted_block",
+        "slotted_block",
+        "flat_plate"
+      ],
+      "l_bracket": [
+        "flat_plate",
+        "bushing",
+        "round_flange",
+        "hex_standoff",
+        "hex_standoff"
+      ],
+      "gusset_bracket": [
+        "l_bracket",
+        "l_bracket",
+        "stepped_shaft",
+        "stepped_shaft",
+        "l_bracket"
+      ],
+      "u_channel": [
+        "slotted_block",
+        "slotted_block",
+        "slotted_block",
+        "slotted_block",
+        "slotted_block"
+      ],
+      "round_flange": [
+        "flat_plate",
+        "round_flange",
+        "round_flange",
+        "round_flange",
+        "flat_plate"
+      ],
+      "stepped_shaft": [
+        "stepped_shaft",
+        "stepped_shaft",
+        "stepped_shaft",
+        "stepped_shaft",
+        "stepped_shaft"
+      ],
+      "bushing": [
+        "bushing",
+        "bushing",
+        "round_flange",
+        "round_flange",
+        "round_flange"
+      ],
+      "slotted_block": [
+        "slotted_block",
+        "slotted_block",
+        "slotted_block",
+        "slotted_block",
+        "slotted_block"
+      ],
+      "hex_standoff": [
+        "hex_standoff",
+        "hex_standoff",
+        "hex_standoff",
+        "hex_standoff",
+        "hex_standoff"
+      ]
+    },
+    "baseline_description_match_mAP": 0.4164360686284391
+  }
+}
